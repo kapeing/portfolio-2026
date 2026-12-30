@@ -1,426 +1,607 @@
 <!DOCTYPE html>
 
 <html lang="ja">
+
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>筈井 香 | デザインと実装をつなぐ、フロントエンドエンジニア</title>
-<meta content="HTML/CSS・UI実装を中心としたWeb制作のポートフォリオ。UI設計から実装・公開・運用までの実務実績を紹介しています。" name="description"/>
-<meta content="#202124" name="theme-color"/>
-<link href="img/favicon.ico?v=2" rel="icon"/>
-<link href="img/apple-touch-icon.png?v=2" rel="apple-touch-icon"/>
-<link href="css/main.css" rel="stylesheet"/>
-<script defer="" src="js/main.js"></script>
-<script defer="True" src="js/design-gallery.js"></script></head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>筈井 香 | デザインと実装をつなぐ、フロントエンドエンジニア</title>
+  <meta content="Web制作の実務経験約8年。HTML/CSS・UI実装を得意とし、Vue.js・Reactを用いた開発、Webデザイン、サイト運用までの制作実績を紹介しています。"
+    name="description" />
+  <meta content="#202124" name="theme-color" />
+  <link href="img/favicon.ico?v=2" rel="icon" />
+  <link href="img/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="css/main.css" rel="stylesheet" />
+  <script defer="" src="js/main.js"></script>
+  <script defer="True" src="js/design-gallery.js"></script>
+</head>
+
 <body id="top">
-<header class="header">
-<nav aria-label="メインナビゲーション" class="nav">
-<a class="site-title" href="#top">筈井 香</a>
-<button aria-controls="nav-menu" aria-expanded="false" aria-label="メニューを開く" class="nav__toggle" type="button">
-<span></span>
-<span></span>
-<span></span>
-</button>
-<ul class="nav__list" id="nav-menu">
-<li><a href="#projects">Projects</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#about">About & Contact</a></li>
-</ul>
-<div class="nav-view-switch" role="group" aria-label="表示する制作実績">
-<button class="nav-view-switch__button" type="button" data-view-button="frontend" aria-pressed="false">Frontend</button>
-<button class="nav-view-switch__button" type="button" data-view-button="design" aria-pressed="false">Design</button>
-</div>
-</nav>
-</header>
-<main><div aria-hidden="true" class="page-edge-wave"></div>
-<section class="hero">
+  <header class="header">
+    <nav aria-label="メインナビゲーション" class="nav">
+      <a class="site-title" href="#top">筈井 香</a>
+      <button aria-controls="nav-menu" aria-expanded="false" aria-label="メニューを開く" class="nav__toggle" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__list" id="nav-menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About & Contact</a></li>
+      </ul>
+      <div class="nav-view-switch" role="group" aria-label="表示する制作実績">
+        <button class="nav-view-switch__button" type="button" data-view-button="frontend"
+          aria-pressed="false">Frontend</button>
+        <button class="nav-view-switch__button" type="button" data-view-button="design"
+          aria-pressed="false">Design</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div aria-hidden="true" class="page-edge-wave"></div>
+    <section class="hero">
 
-<div class="hero__inner">
-<div class="hero__content">
-<p class="hero__label">PORTFOLIO</p>
-<h1 class="hero__title">
-            Webデザインから<br class="sp_only">UI実装まで、<br/>幅広く対応。
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__label">PORTFOLIO</p>
+          <h1 class="hero__title">
+            デザインと実装を<br class="sp-only" />つなぐ、<br />フロントエンド<br class="sp-only" />エンジニア。
           </h1>
-<p class="hero__description">
-            Webデザイン・グラフィック制作からHTML/CSS・Vue.jsによるUI実装まで。
+          <p class="hero__description">
+            Web制作の実務経験<span class="hero__experience">約8年</span>。<br />
+            HTML/CSSを得意とし、<br class="sp-only" />Webデザインからフロントエンド開発まで対応。
           </p>
-<div aria-label="表示する制作実績" class="portfolio-choice" role="group">
-<button aria-pressed="false" class="portfolio-choice__item" data-view-button="design" type="button">
-<svg aria-hidden="true" class="portfolio-choice__shape" focusable="false" preserveaspectratio="none" viewbox="0 0 260 105"><path d="M 15 12 C 45 4 91 12 130 10 C 174 7 229 8 244 18 C 255 28 251 45 250 65 C 249 86 225 92 189 89 C 141 85 94 95 50 91 C 19 90 8 84 9 62 C 10 40 5 20 15 12 Z"></path></svg>
+          <div aria-label="表示する制作実績" class="portfolio-choice" role="group">
+            <button aria-pressed="false" class="portfolio-choice__item" data-view-button="design" type="button">
+              <svg aria-hidden="true" class="portfolio-choice__shape" focusable="false" preserveaspectratio="none"
+                viewbox="0 0 260 105">
+                <path
+                  d="M 15 12 C 45 4 91 12 130 10 C 174 7 229 8 244 18 C 255 28 251 45 250 65 C 249 86 225 92 189 89 C 141 85 94 95 50 91 C 19 90 8 84 9 62 C 10 40 5 20 15 12 Z">
+                </path>
+              </svg>
 
-<span class="portfolio-choice__label">Design <span aria-hidden="true" class="portfolio-choice__arrow">↗</span></span>
-<span class="portfolio-choice__detail">Webデザイン・バナー・<br class="sp_only">DTP</span>
-</button>
-<button aria-pressed="false" class="portfolio-choice__item" data-view-button="frontend" type="button">
-<svg aria-hidden="true" class="portfolio-choice__shape" focusable="false" preserveaspectratio="none" viewbox="0 0 260 105"><path d="M 15 12 C 45 4 91 12 130 10 C 174 7 229 8 244 18 C 255 28 251 45 250 65 C 249 86 225 92 189 89 C 141 85 94 95 50 91 C 19 90 8 84 9 62 C 10 40 5 20 15 12 Z"></path></svg>
+              <span class="portfolio-choice__label">Design <span aria-hidden="true"
+                  class="portfolio-choice__arrow">↗</span></span>
+              <span class="portfolio-choice__detail">Webデザイン・バナー・<br class="sp_only">DTP</span>
+            </button>
+            <button aria-pressed="false" class="portfolio-choice__item" data-view-button="frontend" type="button">
+              <svg aria-hidden="true" class="portfolio-choice__shape" focusable="false" preserveaspectratio="none"
+                viewbox="0 0 260 105">
+                <path
+                  d="M 15 12 C 45 4 91 12 130 10 C 174 7 229 8 244 18 C 255 28 251 45 250 65 C 249 86 225 92 189 89 C 141 85 94 95 50 91 C 19 90 8 84 9 62 C 10 40 5 20 15 12 Z">
+                </path>
+              </svg>
 
-<span class="portfolio-choice__label">Frontend <span aria-hidden="true" class="portfolio-choice__arrow">↗</span></span>
-<span class="portfolio-choice__detail">HTML/CSS・<br class="sp_only">Vue.js・UI実装</span>
-</button>
-</div>
-</div>
-<div aria-hidden="true" class="hero__visual">
-<span class="blob blob--blue"></span>
-<span class="blob blob--pink"></span>
-<span class="blob blob--grayblue"></span>
-<span class="blob blob--cream"></span>
-</div>
-</div>
-</section>
-<div class="page">
-<div class="portfolio-projects" id="projects">
-<section aria-labelledby="design-heading" class="design-projects section" data-view-panel="design" hidden="">
-<div class="design-projects__inner">
-<p class="section-label"> DESIGN WORKS</p>
-<header class="design-projects__header">
-<h2 id="design-heading">デザイン実績</h2>
-<p>Webサイトの企画・構成からデザイン、実装、運用まで。<br/>ブランドや商品の特性に合わせて制作した実務実績をご紹介します。</p>
-</header>
-<div class="design-projects__category-heading"><h3>Web Design</h3><span>06 PROJECTS</span></div>
-<div class="design-work-grid"><article class="design-work-card"><a class="design-work-card__link" href="projects/design/nicospo.html"><div class="design-work-card__image"><img alt="にこすぽの制作画面" loading="lazy" src="img/design/nicospo.jpg"/></div><div class="design-work-card__meta"><span>教育サービスサイト</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">にこすぽ</h4><p class="design-work-card__summary">学校体育事業の一環として展開する教育プログラム「にこすぽ」のWebサイト制作を担当。ヒアリングから提案、デザイン、実装まで一貫して対応しました。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>Illustrator</li><li>HTML/CSS</li><li>CSS Animation</li></ul></a></article>
-<article class="design-work-card"><a class="design-work-card__link" href="projects/design/montane.html"><div class="design-work-card__image"><img alt="Montaneの制作画面" loading="lazy" src="img/design/montane.jpg"/></div><div class="design-work-card__meta"><span>ブランドサイト</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">Montane</h4><p class="design-work-card__summary">アウトドアブランド「Montane」日本公式サイトの制作・運用を担当。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>HTML/CSS</li><li>Site Operation</li></ul></a></article>
-<article class="design-work-card"><a class="design-work-card__link" href="projects/design/primino.html"><div class="design-work-card__image"><img alt="PRIMINOの制作画面" loading="lazy" src="img/design/primino.jpg"/></div><div class="design-work-card__meta"><span>商品特設LP</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">PRIMINO</h4><p class="design-work-card__summary">Montaneのベースレイヤー「PRIMINO」の特設ページ制作を担当。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>HTML/CSS</li><li>Photoshop</li></ul></a></article>
-<article class="design-work-card"><a class="design-work-card__link" href="projects/design/mad-water.html"><div class="design-work-card__image"><img alt="MAD WATERの制作画面" loading="lazy" src="img/design/mad-water.jpg"/></div><div class="design-work-card__meta"><span>商品特設LP</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">MAD WATER</h4><p class="design-work-card__summary">防水バッグブランド「MAD WATER」の商品訴求ページ制作を担当。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>HTML/CSS</li><li>Photoshop</li></ul></a></article>
-<article class="design-work-card"><a class="design-work-card__link" href="projects/design/austrialpin.html"><div class="design-work-card__image"><img alt="AustriAlpinの制作画面" loading="lazy" src="img/design/austrialpin.jpg"/></div><div class="design-work-card__meta"><span>ブランドサイト</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">AustriAlpin</h4><p class="design-work-card__summary">クライミングギアブランド「AustriAlpin」のブランドサイト制作・運用を担当。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>Illustrator</li><li>HTML/CSS</li></ul></a></article>
-<article class="design-work-card"><a class="design-work-card__link" href="projects/design/i-zome.html"><div class="design-work-card__image"><img alt="i-zomeの制作画面" loading="lazy" src="img/design/i-zome.jpg"/></div><div class="design-work-card__meta"><span>商品特設ページ</span><span aria-hidden="true">↗</span></div><h4 class="design-work-card__title">i-zome</h4><p class="design-work-card__summary">i-zome商品のプロモーションページ制作を担当。</p><ul aria-label="使用技術・制作スキル" class="design-work-card__tags"><li>Web Design</li><li>HTML/CSS</li><li>Photoshop</li></ul></a></article></div>
-<div class="design-projects__visual-gallery"><div class="design-projects__category-heading design-projects__category-heading--extra"><h3>Banner Design</h3><span>08 WORKS</span></div><div class="design-work-grid design-work-grid--banners"><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="運動会 グッズカタログの制作画像" loading="lazy" src="img/design/banner_im01.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="Montane 旧モデルセールの制作画像" loading="lazy" src="img/design/banner_im09.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="NIKWAX 秋のケアの制作画像" loading="lazy" src="img/design/banner_im15.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="i-zome / 本藍の制作画像" loading="lazy" src="img/design/banner_im08.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="東京モード学園 × busy beaver proteanの制作画像" loading="lazy" src="img/design/banner_im17.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="CP ヘルメットの制作画像" loading="lazy" src="img/design/banner_im16.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="登山グッズ特集 ザックの制作画像" loading="lazy" src="img/design/banner_im18.jpg"/></div></article><article class="design-work-card design-work-card--gallery"><div class="design-work-card__image design-work-card__image--contain"><img alt="NIKWAXの制作画像" loading="lazy" src="img/design/banner_im23.jpg"/></div></article></div><div class="design-projects__category-heading design-projects__category-heading--extra"><h3>DTP</h3><span>04 GROUPS</span></div><div class="design-work-grid design-work-grid--dtp"><article class="design-work-card design-work-card--gallery"><button aria-label="EVERNEW 2019 キッズ スポーツカタログを拡大表示" class="design-gallery__trigger" data-gallery-images='["img/design/dtp_im10_l.jpg", "img/design/dtp_im11_l.jpg", "img/design/dtp_im12_l.jpg"]' type="button"><div class="design-work-card__image design-work-card__image--contain"><img alt="EVERNEW 2019 キッズ スポーツカタログの制作画像" loading="lazy" src="img/design/dtp_im10_l.jpg"/></div><span class="design-work-card__title">EVERNEW 2019 キッズ スポーツカタログ</span></button></article><article class="design-work-card design-work-card--gallery"><button aria-label="EVERNEW 2019 Outdoor Equipmentを拡大表示" class="design-gallery__trigger" data-gallery-images='["img/design/dtp_im04_l.jpg", "img/design/dtp_im05_l.jpg", "img/design/dtp_im06_l.jpg", "img/design/dtp_im07_l.jpg", "img/design/dtp_im08_l.jpg"]' type="button"><div class="design-work-card__image design-work-card__image--contain"><img alt="EVERNEW 2019 Outdoor Equipmentの制作画像" loading="lazy" src="img/design/dtp_im04_l.jpg"/></div><span class="design-work-card__title">EVERNEW 2019 Outdoor Equipment</span></button></article><article class="design-work-card design-work-card--gallery"><button aria-label="販促チラシを拡大表示" class="design-gallery__trigger" data-gallery-images='["img/design/dtp_im02_l.jpg", "img/design/dtp_im03_l.jpg"]' type="button"><div class="design-work-card__image design-work-card__image--contain"><img alt="販促チラシの制作画像" loading="lazy" src="img/design/dtp_im02_l.jpg"/></div><span class="design-work-card__title">販促チラシ</span></button></article><article class="design-work-card design-work-card--gallery"><button aria-label="製品対応表を拡大表示" class="design-gallery__trigger" data-gallery-images='["img/design/dtp_im01_l.jpg"]' type="button"><div class="design-work-card__image design-work-card__image--contain"><img alt="製品対応表の制作画像" loading="lazy" src="img/design/dtp_im01_l.jpg"/></div><span class="design-work-card__title">製品対応表</span></button></article></div></div>
-</div>
-</section>
-<div class="frontend-projects" data-view-panel="frontend"> <!-- Featured Projects
+              <span class="portfolio-choice__label">Frontend <span aria-hidden="true"
+                  class="portfolio-choice__arrow">↗</span></span>
+              <span class="portfolio-choice__detail">HTML/CSS・<br class="sp_only">Vue.js・UI実装</span>
+            </button>
+          </div>
+        </div>
+        <div aria-hidden="true" class="hero__visual">
+          <span class="blob blob--blue"></span>
+          <span class="blob blob--pink"></span>
+          <span class="blob blob--grayblue"></span>
+          <span class="blob blob--cream"></span>
+        </div>
+      </div>
+    </section>
+    <div class="page">
+      <div class="portfolio-projects" id="projects">
+        <section aria-labelledby="design-heading" class="design-projects section" data-view-panel="design" hidden="">
+          <div class="design-projects__inner">
+            <p class="section-label"> DESIGN WORKS</p>
+            <header class="design-projects__header">
+              <h2 id="design-heading">デザイン実績</h2>
+              <p>Webサイトの企画・構成からデザイン、実装、運用まで。<br />ブランドや商品の特性に合わせて制作した実務実績をご紹介します。</p>
+            </header>
+            <div class="design-projects__category-heading">
+              <h3>Web Design</h3><span>06 PROJECTS</span>
+            </div>
+            <div class="design-work-grid">
+              <article class="design-work-card"><a class="design-work-card__link" href="projects/design/nicospo.html">
+                  <div class="design-work-card__image"><img alt="にこすぽの制作画面" loading="lazy" src="img/design/nicospo.jpg"
+                      width="1578" height="734" /></div>
+                  <div class="design-work-card__meta"><span>運動プログラム・販促サイト</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">にこすぽ</h4>
+                  <p class="design-work-card__summary">
+                    子どもの運動プログラムの紹介と製品の販促を目的としたWebサイト。ヒアリングからデザイン、CSSアニメーションを活用した実装まで一貫して担当しました。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>Illustrator</li>
+                    <li>HTML/CSS</li>
+                    <li>CSS Animation</li>
+                  </ul>
+                </a></article>
+              <article class="design-work-card"><a class="design-work-card__link" href="projects/design/montane.html">
+                  <div class="design-work-card__image"><img alt="Montaneの制作画面" loading="lazy"
+                      src="img/design/montane.jpg" width="1406" height="655" /></div>
+                  <div class="design-work-card__meta"><span>ブランドサイト</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">Montane</h4>
+                  <p class="design-work-card__summary">アウトドアブランド「Montane」日本公式サイトの制作・運用を担当。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>HTML/CSS</li>
+                    <li>Site Operation</li>
+                  </ul>
+                </a></article>
+              <article class="design-work-card"><a class="design-work-card__link" href="projects/design/primino.html">
+                  <div class="design-work-card__image"><img alt="PRIMINOの制作画面" loading="lazy"
+                      src="img/design/primino.jpg" width="1703" height="791" /></div>
+                  <div class="design-work-card__meta"><span>商品特設LP</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">PRIMINO</h4>
+                  <p class="design-work-card__summary">Montaneのベースレイヤー「PRIMINO」の特設ページ制作を担当。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>HTML/CSS</li>
+                    <li>Photoshop</li>
+                  </ul>
+                </a></article>
+              <article class="design-work-card"><a class="design-work-card__link" href="projects/design/mad-water.html">
+                  <div class="design-work-card__image"><img alt="MAD WATERの制作画面" loading="lazy"
+                      src="img/design/mad-water.jpg" width="1602" height="743" /></div>
+                  <div class="design-work-card__meta"><span>商品特設LP</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">MAD WATER</h4>
+                  <p class="design-work-card__summary">防水バッグブランド「MAD WATER」の商品訴求ページ制作を担当。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>HTML/CSS</li>
+                    <li>Photoshop</li>
+                  </ul>
+                </a></article>
+              <article class="design-work-card"><a class="design-work-card__link"
+                  href="projects/design/austrialpin.html">
+                  <div class="design-work-card__image"><img alt="AustriAlpinの制作画面" loading="lazy"
+                      src="img/design/austrialpin.jpg" width="1599" height="742" /></div>
+                  <div class="design-work-card__meta"><span>ブランドサイト</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">AustriAlpin</h4>
+                  <p class="design-work-card__summary">クライミングギアブランド「AustriAlpin」のブランドサイト制作・運用を担当。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>Illustrator</li>
+                    <li>HTML/CSS</li>
+                  </ul>
+                </a></article>
+              <article class="design-work-card"><a class="design-work-card__link" href="projects/design/i-zome.html">
+                  <div class="design-work-card__image"><img alt="i-zomeの制作画面" loading="lazy" src="img/design/i-zome.jpg"
+                      width="1288" height="598" /></div>
+                  <div class="design-work-card__meta"><span>商品特設ページ</span><span aria-hidden="true">↗</span></div>
+                  <h4 class="design-work-card__title">i-zome</h4>
+                  <p class="design-work-card__summary">i-zome商品のプロモーションページ制作を担当。</p>
+                  <ul aria-label="使用技術・制作スキル" class="design-work-card__tags">
+                    <li>Web Design</li>
+                    <li>HTML/CSS</li>
+                    <li>Photoshop</li>
+                  </ul>
+                </a></article>
+            </div>
+            <div class="design-projects__visual-gallery">
+              <div class="design-projects__category-heading design-projects__category-heading--extra">
+                <h3>Banner Design</h3><span>08 WORKS</span>
+              </div>
+              <div class="design-work-grid design-work-grid--banners">
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="運動会 グッズカタログの制作画像"
+                      loading="lazy" src="img/design/banner_im01.jpg" width="150" height="117" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="Montane 旧モデルセールの制作画像"
+                      loading="lazy" src="img/design/banner_im09.jpg" width="200" height="89" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="NIKWAX 秋のケアの制作画像"
+                      loading="lazy" src="img/design/banner_im15.jpg" width="250" height="111" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="i-zome / 本藍の制作画像"
+                      loading="lazy" src="img/design/banner_im08.jpg" width="180" height="100" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img
+                      alt="東京モード学園 × busy beaver proteanの制作画像" loading="lazy" src="img/design/banner_im17.jpg"
+                      width="250" height="111" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="CP ヘルメットの制作画像"
+                      loading="lazy" src="img/design/banner_im16.jpg" width="250" height="102" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="登山グッズ特集 ザックの制作画像"
+                      loading="lazy" src="img/design/banner_im18.jpg" width="250" height="102" /></div>
+                </article>
+                <article class="design-work-card design-work-card--gallery">
+                  <div class="design-work-card__image design-work-card__image--contain"><img alt="NIKWAXの制作画像"
+                      loading="lazy" src="img/design/banner_im23.jpg" width="250" height="111" /></div>
+                </article>
+              </div>
+              <div class="design-projects__category-heading design-projects__category-heading--extra">
+                <h3>DTP</h3><span>04 GROUPS</span>
+              </div>
+              <div class="design-work-grid design-work-grid--dtp">
+                <article class="design-work-card design-work-card--gallery"><button
+                    aria-label="EVERNEW 2019 キッズ スポーツカタログを拡大表示" class="design-gallery__trigger"
+                    data-gallery-images='["img/design/dtp_im10_l.jpg", "img/design/dtp_im11_l.jpg", "img/design/dtp_im12_l.jpg"]'
+                    type="button">
+                    <div class="design-work-card__image design-work-card__image--contain"><img
+                        alt="EVERNEW 2019 キッズ スポーツカタログの制作画像" loading="lazy" src="img/design/dtp_im10_l.jpg" width="595"
+                        height="842" /></div><span class="design-work-card__title">EVERNEW 2019 キッズ スポーツカタログ</span>
+                  </button></article>
+                <article class="design-work-card design-work-card--gallery"><button
+                    aria-label="EVERNEW 2019 Outdoor Equipmentを拡大表示" class="design-gallery__trigger"
+                    data-gallery-images='["img/design/dtp_im04_l.jpg", "img/design/dtp_im05_l.jpg", "img/design/dtp_im06_l.jpg", "img/design/dtp_im07_l.jpg", "img/design/dtp_im08_l.jpg"]'
+                    type="button">
+                    <div class="design-work-card__image design-work-card__image--contain"><img
+                        alt="EVERNEW 2019 Outdoor Equipmentの制作画像" loading="lazy" src="img/design/dtp_im04_l.jpg"
+                        width="595" height="842" /></div><span class="design-work-card__title">EVERNEW 2019 Outdoor
+                      Equipment</span>
+                  </button></article>
+                <article class="design-work-card design-work-card--gallery"><button aria-label="販促チラシを拡大表示"
+                    class="design-gallery__trigger"
+                    data-gallery-images='["img/design/dtp_im02_l.jpg", "img/design/dtp_im03_l.jpg"]' type="button">
+                    <div class="design-work-card__image design-work-card__image--contain"><img alt="販促チラシの制作画像"
+                        loading="lazy" src="img/design/dtp_im02_l.jpg" width="595" height="827" /></div><span
+                      class="design-work-card__title">販促チラシ</span>
+                  </button></article>
+                <article class="design-work-card design-work-card--gallery"><button aria-label="製品対応表を拡大表示"
+                    class="design-gallery__trigger" data-gallery-images='["img/design/dtp_im01_l.jpg"]' type="button">
+                    <div class="design-work-card__image design-work-card__image--contain"><img alt="製品対応表の制作画像"
+                        loading="lazy" src="img/design/dtp_im01_l.jpg" width="981" height="1013" /></div><span
+                      class="design-work-card__title">製品対応表</span>
+                  </button></article>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="frontend-projects" data-view-panel="frontend"> <!-- Featured Projects
       ======================================== -->
-<section class="featured-project section">
-<!-- 01 HANOWA -->
-<div class="featured-project__inner featured-project__inner--hanowa">
-<header class="featured-project__header">
-<p class="section-label">
+          <section class="featured-project section">
+            <!-- 01 HANOWA -->
+            <div class="featured-project__inner featured-project__inner--hanowa">
+              <header class="featured-project__header">
+                <p class="project-card__type">
+                  FRONTEND DEVELOPMENT
+                </p>
+                <h2 class="featured-project__title">HANOWA</h2>
+                <p class="featured-project__name">
+                  歯科医療従事者向けマッチングサービス
+                </p>
+                <p class="featured-project__description">
+                  Vue.jsによるフロントエンド開発を担当。
+                  メッセージ画面の大規模リニューアルでは、仕様の整理からAPI連携、
+                  開発タスクの分割、段階的なリリースまで携わりました。
+                </p>
+                <ul class="project-card__tags">
+                  <li>Vue.js</li>
+                  <li>JavaScript</li>
+                  <li>HTML/CSS</li>
+                  <li>Axios</li>
+                  <li>GitHub</li>
+                  <li>Figma</li>
+                </ul>
+              </header>
+              <div class="featured-project__visual">
+                <a aria-label="HANOWAの担当業務・制作実績を見る" href="projects/hanowa.html">
+                  <div class="featured-project__image-wrap">
+                    <img alt="HANOWA サービス紹介画面" class="featured-project__image" loading="lazy"
+                      src="img/project-hanowa.png" width="1301" height="891" />
+                  </div>
+                </a>
+              </div>
+              <div class="featured-project__footer">
+                <a class="featured-project__link" href="projects/hanowa.html">
+                  <span>View Project</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <div class="featured-project__inner">
+              <div class="featured-project__grid">
 
-              FEATURED PROJECT
-            </p>
-<h2 class="featured-project__title">HANOWA</h2>
-<p class="featured-project__name">
-              歯科医療従事者向けマッチングサービス
-            </p>
-<p class="featured-project__description">
-              歯科医療従事者と歯科医院をつなぐサービスの
-              フロントエンド開発に参加。
-              新規画面の実装から既存機能の改修まで、
-              幅広く担当しました。
-            </p>
-<ul class="featured-project__tags">
-<li>Vue.js</li>
-<li>TypeScript</li>
-<li>HTML</li>
-<li>CSS</li>
-<li>Ruby</li>
-<li>Ruby on Rails</li>
-<li>API連携</li>
-</ul>
-</header>
-<div class="featured-project__visual">
-<a aria-label="HANOWA公式サイトを別タブで開く" href="https://hanowa.net/" rel="noopener noreferrer" target="_blank">
-<div class="featured-project__image-wrap">
-<img alt="HANOWA サービス紹介画面" class="featured-project__image" src="img/project-hanowa.png"/>
-</div>
-</a>
-</div>
-<div class="hanowa-details">
-<div class="hanowa-details__item">
-<h3 class="hanowa-details__title">主な担当業務</h3>
-<ul class="hanowa-details__list">
-<li>Vue.jsを用いた画面実装・改修、API連携</li>
-<li>メッセージ画面のリニューアル（約2か月、フロントエンド実装を単独担当）</li>
-<li>共通コンポーネントの切り出し・改修</li>
-</ul>
-</div>
-<div class="hanowa-details__item">
-<h3 class="hanowa-details__title">実装で工夫したこと</h3>
-<p class="hanowa-details__text">
-                デザインシステムをもとに、コンポーネントの共通化や再利用を意識。
-                デザイナーと直接仕様を確認しながら、
-                余白やサイズなど細部までデザインを忠実に再現しました。
+                <!-- HTMLメールエディタ -->
+                <article class="project-card">
+                  <a class="project-card__image-link" href="projects/mail-publisher.html">
+                    <div class="project-card__image-wrap">
+                      <img class="project-card__image" src="img/mail-publisher-main.png" alt="HTMLメールエディタの画面"
+                        loading="lazy">
+                    </div>
+                  </a>
+                  <div class="project-card__body">
+                    <p class="project-card__type">UI/UX DESIGN &amp; FRONTEND</p>
+                    <h2 class="project-card__title">HTMLメールエディタ</h2>
+                    <p class="project-card__description">
+                      HTMLメールエディタの新UIの設計・デザイン全般、
+                      アイコン制作、Vue.jsによる画面実装の一部を担当しました。
+                    </p>
+                    <ul class="project-card__tags">
+                      <li>UI DESIGN</li>
+                      <li>Vue.js</li>
+                      <li>HTML/CSS</li>
+                      <li>Adobe XD</li>
+                      <li>Illustrator</li>
+                    </ul>
+                    <a class="project-card__link" href="projects/mail-publisher.html">
+                      View Project <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- タメルメ -->
+                <article class="project-card">
+                  <a class="project-card__image-link" href="projects/tamerume.html">
+                    <div class="project-card__image-wrap">
+                      <img class="project-card__image" src="img/project-tamerume.png" alt="タメルメのLP" loading="lazy">
+                    </div>
+                  </a>
+                  <div class="project-card__body">
+                    <p class="project-card__type">UI/UX DESIGN &amp; FRONTEND</p>
+                    <h2 class="project-card__title">タメルメ</h2>
+                    <p class="project-card__description">
+                      家計簿管理Webサービスの全面リニューアル。
+                      UI設計、アイコン制作、Reactによる画面実装、
+                      LP制作を担当しました。
+                    </p>
+                    <ul class="project-card__tags">
+                      <li>UI DESIGN</li>
+                      <li>React</li>
+                      <li>HTML/CSS</li>
+                      <li>Illustrator</li>
+                    </ul>
+                    <a class="project-card__link" href="projects/tamerume.html">
+                      View Project <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </section>
+          <!-- Other Projects
+      ======================================== -->
+          <section class="other-projects section">
+            <div class="other-projects__inner">
+              <header class="other-projects__header">
+                <h2 class="other-projects__heading">その他の実績</h2>
+              </header>
+              </header>
+              <div class="other-projects__grid">
+                <!-- にこすぽ -->
+                <article class="project-card">
+                  <a class="project-card__image-link" href="projects/design/nicospo.html" aria-label="にこすぽの制作実績を見る">
+                    <div class="project-card__image-wrap">
+                      <img alt="にこすぽ ランディングページ" class="project-card__image" loading="lazy" src="img/project-nikospo.png"
+                        width="1027" height="808" />
+                    </div>
+                  </a>
+                  <div class="project-card__body">
+                    <p class="project-card__type">
+                      WEB SITE
+                    </p>
+                    <h3 class="project-card__title">
+                      にこすぽ
+                    </h3>
+                    <p class="project-card__description">
+                      子どもの運動プログラムの紹介・製品の販促サイト。
+                      ヒアリングからデザイン、CSSアニメーションを活用した実装、公開まで一貫して担当しました。
+                    </p>
+                    <ul class="project-card__tags">
+                      <li>DESIGN</li>
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>Illustrator</li>
+                    </ul>
+                    <a class="project-card__link" href="projects/design/nicospo.html">View Project <span
+                        aria-hidden="true">→</span></a>
+                  </div>
+                </article>
+                <!-- 非公開案件 -->
+                <article class="project-card">
+                  <div class="project-card__image-wrap">
+                    <img alt="非公開案件 制作実績" class="project-card__image" loading="lazy" src="img/project-l.png"
+                      width="1536" height="1024" />
+                  </div>
+                  <div class="project-card__body">
+                    <p class="project-card__type">
+                      WEB DEVELOPMENT
+                    </p>
+                    <h3 class="project-card__title">
+                      非公開案件
+                    </h3>
+                    <p class="project-card__description">
+                      企画LPや既存サイトのページ制作やAPI連携に加え、
+                      独自CMSの管理画面改修・全面リニューアル、
+                      テンプレート差し替えを担当しました。
+                    </p>
+                    <ul class="project-card__tags">
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>PHP</li>
+                      <li>API連携</li>
+                      <li>CMSカスタマイズ</li>
+                    </ul>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div aria-label="スキルとプロフィール" class="portfolio-profile">
+        <!-- Skills
+      ======================================== -->
+        <section class="skills section" id="skills">
+          <div class="skills__inner">
+            <header class="skills__header">
+              <p class="section-label">
+
+                SKILLS
               </p>
-</div>
-</div>
-<div class="featured-project__footer">
-<a class="featured-project__link" href="https://hanowa.net/" rel="noopener noreferrer" target="_blank">
-<span>公式サイトを見る</span>
-<span aria-hidden="true">→</span>
-</a>
-</div>
-</div>
-<!-- 02 HTMLメールエディタ -->
-<div class="featured-project__inner">
-<header class="featured-project__header">
-<p class="section-label">
+              <h2 class="skills__title">できること</h2>
+            </header>
+            <div class="skills__main">
+              <!-- フロントエンド開発 -->
+              <article class="skill-feature">
+                <div class="skill-feature__number">01</div>
+                <div class="skill-feature__heading">
+                  <h3>フロントエンド開発</h3>
+                  <p class="skill-feature__catch">
+                    チームで連携し、Webアプリケーションを実装する。
+                  </p>
+                </div>
+                <div class="skill-feature__content">
+                  <p>
+                    Vue.js・Reactを用いた画面実装や既存機能の改修、TypeScriptを用いた開発を経験。AxiosによるAPI連携では、データの取得・表示やフォーム入力内容の送信を担当しました。Gitによるチーム開発と、他職種との仕様調整にも携わってきました。
+                  </p>
+                  <ul class="skill-tags">
+                    <li>Vue.js</li>
+                    <li>React</li>
+                    <li>JavaScript</li>
+                    <li>Axios</li>
+                    <li>Git</li>
+                    <li>API連携</li>
+                  </ul>
+                </div>
+              </article>
+              <!-- HTML / CSS・UI実装 -->
+              <article class="skill-feature">
+                <div class="skill-feature__number">02</div>
+                <div class="skill-feature__heading">
+                  <h3>HTML/CSS・UI実装<small class="skill-feature__specialty">得意分野</small></h3>
+                  <p class="skill-feature__catch">
+                    デザインを、精度高くWeb上に再現する。
+                  </p>
+                </div>
+                <div class="skill-feature__content">
+                  <p>
+                    デザインの意図をくみ取りながら、
+                    レスポンシブ対応やCSSアニメーション、
+                    UIコンポーネントの実装を行います。
+                    見た目の再現性だけでなく、
+                    保守性や再利用性も意識してコーディングします。
+                  </p>
+                  <ul class="skill-tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Sass</li>
+                    <li>Responsive</li>
+                    <li>CSS Animation</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+            <!-- Other Skills -->
+            <div class="skills__other">
+              <div class="skills__other-heading">
+                <p class="section-label">
 
-              FEATURED PROJECT
-            </p>
-<h2 class="featured-project__title">
-              HTMLメール<br class="sp-only"/>エディタ
-            </h2>
-<p class="featured-project__name">
-              Mail Publisher HTML editor
-            </p>
-<p class="featured-project__description">
-              HTMLの知識がないユーザーでも、<br/>
-              直感的にメールを作成できるエディタの<br/>
-              UIデザイン・実装を担当しました。
-            </p>
-<ul class="featured-project__tags">
-<li>UI DESIGN</li>
-<li>HTML</li>
-<li>CSS</li>
-<li>Vue.js</li>
-</ul>
-</header>
-<div class="featured-project__visual">
-<div class="featured-project__image-wrap">
-<img alt="Mail Publisher HTML editor メーリング一覧画面" class="featured-project__image" src="img/mail-publisher-main.png"/>
-</div>
-</div>
-<div class="featured-project__footer">
-<a class="featured-project__link" href="projects/mail-publisher.html">
-<span>View Project</span>
-<span aria-hidden="true">→</span>
-</a>
-</div>
-</div>
-</section>
-<!-- Other Projects
+                  OTHER SKILLS
+                </p>
+                <h3>そのほか対応できること</h3>
+              </div>
+              <div class="skills__other-list">
+                <!-- UI・Webデザイン -->
+                <article class="skill-other">
+                  <span class="skill-other__number">01</span>
+                  <h4>UI・Webデザイン</h4>
+                  <p>
+                    画面構成、ワイヤーフレーム、UIデザイン、
+                    Webサイト・LPのデザイン。
+                  </p>
+                  <p class="skill-other__tools">
+                    Adobe XD / Illustrator / Photoshop / Figma（デザイン確認）
+                  </p>
+                </article>
+                <!-- 更新・運用 -->
+                <article class="skill-other">
+                  <span class="skill-other__number">02</span>
+                  <h4>更新・運用</h4>
+                  <p>
+                    独自CMSの管理画面改修・テンプレート差し替え、
+                    ページ追加・更新、既存サイトの改修、
+                    QA、本番リリース、公開後の継続運用。
+                  </p>
+                  <p class="skill-other__tools">
+                    独自CMS / PHP（一部修正） / QA / Release
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- About
       ======================================== -->
-<section class="other-projects section">
-<div class="other-projects__inner">
-<header class="other-projects__header">
-<p class="section-label">
+        <section class="about section" id="about">
+          <div class="about__inner">
+            <p class="section-label">
 
-              OTHER PROJECTS
+              ABOUT ME
             </p>
-<h2 class="other-projects__heading">
-              その他の実績
-            </h2>
-</header>
-<div class="other-projects__grid">
-<!-- にこすぽ -->
-<article class="project-card">
-<a class="project-card__image-link" href="https://nicospo.jp/" rel="noopener noreferrer" target="_blank">
-<div class="project-card__image-wrap">
-<img alt="にこすぽ ランディングページ" class="project-card__image" src="img/project-nikospo.png"/>
-</div>
-</a>
-<div class="project-card__body">
-<p class="project-card__type">
-                  LANDING PAGE
+            <div class="about__body">
+              <div class="about__visual">
+                <img alt="かぺのイラスト" class="about__image" loading="lazy" src="img/about-kape.png" width="835"
+                  height="831" />
+              </div>
+              <div class="about__text">
+                <p>
+                  大分県の自然に囲まれた場所で、家族とのんびり暮らしています。<br>
+                  好きなこと(もの)は動画鑑賞・食べること・旦那。<br>
+                  自分のこだわりは少なめなので、人の考えをすんなり受け入れられます。<br>
+                  人に頼られると、がぜん張り切るタイプです。
+
                 </p>
-<h3 class="project-card__title">
-                  にこすぽ
-                </h3>
-<p class="project-card__description">
-                  教育サービスのランディングページ。
-                  構成・デザインからHTML/CSS実装、公開まで一貫して担当しました。
-                </p>
-<ul class="project-card__tags">
-<li>DESIGN</li>
-<li>HTML</li>
-<li>CSS</li>
-<li>Illustrator</li>
-</ul>
-</div>
-</article>
-<!-- 非公開案件 -->
-<article class="project-card">
-<div class="project-card__image-wrap">
-<img alt="非公開案件 制作実績" class="project-card__image" src="img/project-l.png"/>
-</div>
-<div class="project-card__body">
-<p class="project-card__type">
-                  WEB DEVELOPMENT
-                </p>
-<h3 class="project-card__title">
-                  非公開案件
-                </h3>
-<p class="project-card__description">
-                  企画LPや既存サイトのページ制作やAPI連携に加え、
-                  独自CMSの管理画面改修・全面リニューアル、
-                  テンプレート差し替えを担当しました。
-                </p>
-<ul class="project-card__tags">
-<li>HTML</li>
-<li>CSS</li>
-<li>PHP</li>
-<li>API連携</li>
-<li>CMSカスタマイズ</li>
-</ul>
-</div>
-</article>
-</div>
-</div>
-</section>
-</div></div>
-<div aria-label="スキルとプロフィール" class="portfolio-profile">
-<!-- Skills
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- Contact
       ======================================== -->
-<section class="skills section" id="skills">
-<div class="skills__inner">
-<header class="skills__header">
-<p class="section-label">
-
-              SKILLS
-            </p>
-<h2 class="skills__title">できること</h2>
-</header>
-<div class="skills__main">
-<!-- フロントエンド開発 -->
-<article class="skill-feature">
-<div class="skill-feature__number">01</div>
-<div class="skill-feature__heading">
-<h3>フロントエンド開発</h3>
-<p class="skill-feature__catch">
-                  チームで連携し、Webアプリケーションを実装する。
-                </p>
-</div>
-<div class="skill-feature__content">
-<p>
-                  Vue.jsを用いた新規画面の実装や既存機能の改修、
-                  API連携、共通コンポーネントの改修などを経験。
-                  Gitを用いたチーム開発にも携わってきました。
-                </p>
-<ul class="skill-tags">
-<li>Vue.js</li>
-<li>TypeScript</li>
-<li>JavaScript</li>
-<li>Git</li>
-<li>API連携</li>
-</ul>
-</div>
-</article>
-<!-- HTML / CSS・UI実装 -->
-<article class="skill-feature">
-<div class="skill-feature__number">02</div>
-<div class="skill-feature__heading">
-<h3>HTML/CSS・UI実装</h3>
-<p class="skill-feature__catch">
-                  デザインを、精度高くWeb上に再現する。
-                </p>
-</div>
-<div class="skill-feature__content">
-<p>
-                  デザインの意図をくみ取りながら、
-                  レスポンシブ対応やCSSアニメーション、
-                  UIコンポーネントの実装を行います。
-                  見た目の再現性だけでなく、
-                  保守性や再利用性も意識してコーディングします。
-                </p>
-<ul class="skill-tags">
-<li>HTML</li>
-<li>CSS</li>
-<li>Sass</li>
-<li>Responsive</li>
-<li>CSS Animation</li>
-</ul>
-</div>
-</article>
-</div>
-<!-- Other Skills -->
-<div class="skills__other">
-<div class="skills__other-heading">
-<p class="section-label">
-
-                OTHER SKILLS
-              </p>
-<h3>そのほか対応できること</h3>
-</div>
-<div class="skills__other-list">
-<!-- UI・Webデザイン -->
-<article class="skill-other">
-<span class="skill-other__number">01</span>
-<h4>UI・Webデザイン</h4>
-<p>
-                  画面構成、ワイヤーフレーム、UIデザイン、
-                  Webサイト・LPのデザイン。
-                </p>
-<p class="skill-other__tools">
-                  Figma / Photoshop / Illustrator
-                </p>
-</article>
-<!-- 更新・運用 -->
-<article class="skill-other">
-<span class="skill-other__number">02</span>
-<h4>更新・運用</h4>
-<p>
-  独自CMSの管理画面改修・テンプレート差し替え、
-  ページ追加・更新、既存サイトの改修、
-  QA、本番リリース、公開後の継続運用。
-</p>
-<p class="skill-other__tools">
-                CMS / Update / QA / Release
-                </p>
-</article>
-</div>
-</div>
-</div>
-</section>
-<!-- About
-      ======================================== -->
-<section class="about section" id="about">
-<div class="about__inner">
-<p class="section-label">
-
-            ABOUT ME
-          </p>
-<div class="about__body">
-<div class="about__visual">
-<img alt="かぺのイラスト" class="about__image" loading="lazy" src="img/about-kape.png"/>
-</div>
-<div class="about__text">
-<p>
-                大分県の自然に囲まれた場所で、家族とのんびり暮らしています。<br>
-                好きなこと(もの)は動画鑑賞・食べること・旦那。<br>
-                自分のこだわりは少なめなので、人の考えをすんなり受け入れられます。<br>
-                人に頼られると、がぜん張り切るタイプです。
-
-              </p>
-</div>
-</div>
-</div>
-</section>
-</div>
-<!-- Contact
-      ======================================== -->
-<section class="contact section">
-<div class="contact__inner">
-<p class="section-label">
+      <section class="contact section" id="contact">
+        <div class="contact__inner">
+          <p class="section-label">
 
             CONTACT
           </p>
-<div class="contact__content">
-<div class="contact__heading">
-<h2>お気軽にご連絡ください。</h2>
-</div>
-<div class="contact__body">
-<p>
-                Web制作、UI実装、更新・運用などについて<br/>
+          <div class="contact__content">
+            <div class="contact__heading">
+              <h2>お気軽にご連絡ください。</h2>
+            </div>
+            <div class="contact__body">
+              <p>
+                Web制作、UI実装、更新・運用などについて<br />
                 ご相談いただけます。
               </p>
-<a class="contact__link" href="mailto:kaori.hazui@gmail.com">
-<span>メールで問い合わせる</span>
-<span aria-hidden="true" class="contact__arrow">→</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-</div>
-</main>
-<!-- Footer
+              <a class="contact__link" href="mailto:kaori.hazui@gmail.com">
+                <span>メールで問い合わせる</span>
+                <span aria-hidden="true" class="contact__arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- Footer
   ======================================== -->
-<footer class="footer">
-<div class="footer__inner">
-<p class="footer__name">筈井 香</p>
-<p class="footer__copyright">
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__name">筈井 香</p>
+      <p class="footer__copyright">
         © 2026 Kaori Hazui
       </p>
-</div>
-</footer>
-<div aria-label="作品画像の拡大表示" aria-modal="true" class="design-lightbox" hidden="" id="design-lightbox" role="dialog"><div class="design-lightbox__backdrop" data-gallery-close=""></div><div class="design-lightbox__panel"><button aria-label="閉じる" class="design-lightbox__close" data-gallery-close="" type="button">×</button><img alt="拡大した制作画像" class="design-lightbox__image"/><div class="design-lightbox__nav"><button aria-label="前の画像" class="design-lightbox__prev" type="button">← 前へ</button><span aria-live="polite" class="design-lightbox__count"></span><button aria-label="次の画像" class="design-lightbox__next" type="button">次へ →</button></div></div></div><button class="back-to-top" type="button" aria-label="ページの先頭に戻る" title="トップに戻る" hidden><span aria-hidden="true">↑</span></button>
+    </div>
+  </footer>
+  <div aria-label="作品画像の拡大表示" aria-modal="true" class="design-lightbox" hidden="" id="design-lightbox" role="dialog">
+    <div class="design-lightbox__backdrop" data-gallery-close=""></div>
+    <div class="design-lightbox__panel"><button aria-label="閉じる" class="design-lightbox__close" data-gallery-close=""
+        type="button">×</button><img alt="拡大した制作画像" class="design-lightbox__image" />
+      <div class="design-lightbox__nav"><button aria-label="前の画像" class="design-lightbox__prev" type="button">←
+          前へ</button><span aria-live="polite" class="design-lightbox__count"></span><button aria-label="次の画像"
+          class="design-lightbox__next" type="button">次へ →</button></div>
+    </div>
+  </div><button class="back-to-top" type="button" aria-label="ページの先頭に戻る" title="トップに戻る" hidden><span
+      aria-hidden="true">↑</span></button>
 </body>
+
 </html>
