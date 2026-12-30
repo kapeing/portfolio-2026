@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HANOWAのフロントエンド開発事例。メッセージ画面の大規模リニューアル、仕様調整、段階的なリリースへの取り組み。">
+  <title>HANOWA | 筈井 香</title>
+  <link rel="icon" href="../img/favicon.ico">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/project-detail.css">
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body class="case-study">
+  <header class="header">
+    <nav class="nav" aria-label="メインナビゲーション">
+      <a class="site-title" href="../index.html">筈井 香</a>
+      <a class="case-study__nav-back" href="../index.html?view=frontend#projects">Frontend Works に戻る</a>
+    </nav>
+  </header>
+  <main>
+    <section class="project-overview section">
+      <div class="project-detail__inner">
+        <p class="section-label">PROJECT OVERVIEW</p>
+        <h1 class="project-overview__title">HANOWA</h1>
+        <p class="project-overview__subtitle">歯科医療従事者向けマッチングサービス</p>
+        <p class="project-overview__lead">
+          歯科衛生士と歯科医院をつなぐサービスのフロントエンド開発に参加。新規画面の実装や既存機能の改修、API連携を担当しました。特にメッセージ画面のリニューアルでは、仕様の整理から段階的なリリースまで携わりました。</p>
+        <dl class="project-overview__meta">
+          <div>
+            <dt>PERIOD</dt>
+            <dd>2022年6月 ～ 2024年8月（業務委託）</dd>
+          </div>
+          <div>
+            <dt>ROLE</dt>
+            <dd>フロントエンドエンジニア（デザイナーによるFigmaのデザインをもとに実装）</dd>
+          </div>
+          <div>
+            <dt>TECHNOLOGY</dt>
+            <dd>Vue.js / HTML / CSS / JavaScript / Axios / GitHub / Jira / Slack / TypeScript</dd>
+          </div>
+          <div>
+            <dt>TEAM</dt>
+            <dd>プロダクトマネージャー、デザイナー、バックエンドエンジニアとのチーム開発</dd>
+          </div>
+        </dl>
+        <figure class="project-overview__visual">
+          <a href="https://hanowa.net/" target="_blank" rel="noopener noreferrer">
+            <img src="../img/project-hanowa-message.png" width="1340" height="573"
+              alt="HANOWAのメッセージ画面。メッセージ一覧、送受信画面、相手のプロフィールや各種操作ボタン。">
+          </a>
+          <figcaption>メッセージ画面（出典：HANOWA公式ヘルプ）</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="project-background section">
+      <div class="project-detail__inner">
+        <p class="section-label">BACKGROUND</p>
+        <div class="project-detail__split">
+          <h2>使いにくさを解消する<br>メッセージ画面の刷新。</h2>
+          <div class="project-detail__body">
+            <p>
+              マッチングした歯科衛生士と歯科医院がやり取りするメッセージ機能に対し、利用者から使いにくさについて多くの要望が寄せられていました。デザインの刷新に合わせ、お気に入り登録や定型文など複数の機能を追加することになりました。
+            </p>
+            <p>当初は「メッセージ画面のリニューアル」という一つの開発タスクでしたが、既存画面と新しいデザインを照合していく中で、フロントエンドの実装だけでは完結しない大規模な改修であることが判明しました。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="project-design section">
+      <div class="project-detail__inner">
+        <p class="section-label">DEVELOPMENT PROCESS</p>
+        <h2>必要な機能を整理し、実装可能な単位へ。</h2>
+        <p class="project-detail__intro">既存の挙動、PdMからの要望、Figmaのデザイン案をもとに、機能の要件と必要なAPIを洗い出し、関係者と認識をすり合わせました。</p>
+        <ol class="case-study__steps">
+          <li><span class="case-study__step-number">01</span>
+            <h3>既存仕様の調査</h3>
+            <p>画面の動作を確認し、新画面に必要な機能・挙動とAPIを整理。</p>
+          </li>
+          <li><span class="case-study__step-number">02</span>
+            <h3>仕様のすり合わせ</h3>
+            <p>PdM・デザイナーと認識を合わせ、不足するAPIはバックエンド担当者に相談。</p>
+          </li>
+          <li><span class="case-study__step-number">03</span>
+            <h3>開発タスクの分割</h3>
+            <p>工数と依存関係を考慮して機能単位のチケットに分け、会議でチームに共有。</p>
+          </li>
+          <li><span class="case-study__step-number">04</span>
+            <h3>段階的なリリース</h3>
+            <p>メッセージの送受信を先行し、利用者が必要とする機能を順次追加。</p>
+          </li>
+        </ol>
+        <div class="project-design__feature">
+          <h3>実装・リリースした主な追加機能</h3>
+          <div class="case-study__feature-list">
+            <article>
+              <h4>お気に入り登録</h4>
+              <p>やり取りする相手をお気に入りに登録できるようにする。</p>
+            </article>
+            <article>
+              <h4>定型文のテンプレート</h4>
+              <p>スカウトへのお断りなど、定型文を利用して返信できるようにする。</p>
+            </article>
+            <article>
+              <h4>ブロック機能</h4>
+              <p>やり取りする相手を管理できるようにする。</p>
+            </article>
+            <article>
+              <h4>履歴書・国家資格免許の閲覧</h4>
+              <p>メッセージ画面から相手の履歴書や国家資格免許を確認できるようにする。</p>
+            </article>
+            <article>
+              <h4>初回メッセージ返信率の表示</h4>
+              <p>相手の初回メッセージへの返信率を確認できるようにする。</p>
+            </article>
+          </div>
+          <p>このほか、メモ機能や直接雇用に関わる「オメデトウ」機能のフロントエンド実装にも携わりました。</p>
+        </div>
+      </div>
+    </section>
+    <section class="project-implementation section">
+      <div class="project-detail__inner">
+        <p class="section-label">IMPLEMENTATION</p>
+        <div class="project-detail__split">
+          <h2>公開後の運用を考えた<br>キャンペーン表示機能。</h2>
+          <div class="project-detail__body">
+            <p>歯科医院や歯科衛生士の一覧画面で、5件ごとに期間限定のキャンペーンバナーを表示する機能を実装しました。</p>
+            <p>キャンペーンの開始・終了に合わせて表示を変更できるよう、環境変数で表示・非表示を切り替える構成としました。キャンペーン開催ごとに表示制御のコードを改修する必要がない仕組みです。</p>
+            <ul class="project-implementation__tags">
+              <li>Vue.js</li>
+              <li>JavaScript</li>
+              <li>HTML/CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="project-result section">
+      <div class="project-detail__inner">
+        <p class="section-label">COLLABORATION</p>
+        <div class="project-result__content">
+          <h2>認識のずれをなくし、<br>チームで開発を進める。</h2>
+          <p>Jiraで提示された機能要望に対する技術的な助言や、実装前の仕様確認、バックエンドエンジニアとのAPI調整を行いました。GitHubのプルリクエストを通じてコードレビューにも対応しています。</p>
+          <p>フルリモート環境では、週1回の定例会議に加え、Slackで担当タスクの進捗をこまめに共有。気軽に相談・意見交換ができるコミュニケーションを心掛けました。</p>
+        </div>
+        <div class="case-study__links">
+          <a class="project-detail__back" href="../index.html?view=frontend#projects">← Back to Projects</a>
+          <a class="project-detail__back" href="https://hanowa.net/" target="_blank" rel="noopener noreferrer">公式サイトを見る
+            ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__name">筈井 香</p><small class="footer__copyright">&copy; 2026 Kaori Hazui</small>
+    </div>
+  </footer>
+</body>
+
+</html>

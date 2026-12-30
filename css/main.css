@@ -801,6 +801,33 @@ button:focus-visible {
     padding-top: 56px;
   }
 }
+/* Featured Projects 2カラム */
+.featured-project__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 64px);
+}
+
+.featured-project__grid .project-card__image-wrap {
+  aspect-ratio: 2 / 1;
+  background: #fff;
+}
+
+.featured-project__grid .project-card__image {
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .featured-project__grid {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}
+/* 次の代表実績との間隔 */
+.featured-project__inner--hanowa + .featured-project__inner {
+  margin-top: 64px;
+  padding-top: 64px;
+}
 
 
 /* Header
@@ -893,6 +920,7 @@ button:focus-visible {
 .featured-project__image {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: 12px;
   box-shadow:
     0 24px 60px rgba(60, 70, 80, 0.08),
@@ -968,12 +996,28 @@ button:focus-visible {
 /* HANOWA
 ======================================== */
 
+.featured-project__inner--hanowa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-areas:
+    "header visual"
+    "footer visual";
+  column-gap: clamp(32px, 4vw, 64px);
+  row-gap: 24px;
+  align-items: center;
+}
+
 .featured-project__inner--hanowa .featured-project__header {
-  margin-bottom: 40px;
+  grid-area: header;
+  margin: 0;
+  align-self: end;
 }
 
 .featured-project__inner--hanowa .featured-project__visual {
-  margin-top: 0;
+  grid-area: visual;
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 
 .featured-project__inner--hanowa .featured-project__image-wrap {
@@ -983,6 +1027,27 @@ button:focus-visible {
 .featured-project__inner--hanowa .featured-project__image {
   height: auto;
   object-fit: contain;
+}
+
+.featured-project__inner--hanowa .featured-project__footer {
+  grid-area: footer;
+  justify-content: flex-start;
+  align-self: start;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .featured-project__inner--hanowa {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "visual"
+      "footer";
+  }
+
+  .featured-project__inner--hanowa .featured-project__footer {
+    justify-content: flex-end;
+  }
 }
 
 /* Details
@@ -1065,17 +1130,6 @@ button:focus-visible {
   }
 }
 
-/* HANOWAの画像サイズ調整 */
-.featured-project__inner--hanowa .featured-project__visual {
-  width: 78%;
-  margin-inline: auto;
-}
-
-@media (max-width: 768px) {
-  .featured-project__inner--hanowa .featured-project__visual {
-    width: 100%;
-  }
-}
 
 
 
@@ -1117,8 +1171,8 @@ button:focus-visible {
 
 .other-projects__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(28px, 4vw, 64px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
 }
 
 /* Project Card
@@ -1254,6 +1308,12 @@ button:focus-visible {
 /* Other Projects responsive
 ======================================== */
 
+@media (max-width: 900px) {
+  .other-projects__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
   .other-projects__header {
     margin-bottom: 44px;
@@ -1261,7 +1321,6 @@ button:focus-visible {
 
   .other-projects__grid {
     grid-template-columns: 1fr;
-    gap: 72px;
   }
 
   .project-card__description {
@@ -1382,8 +1441,11 @@ button:focus-visible {
 }
 
 .skills__inner {
-  width: min(1080px, calc(100% - 80px));
-  margin: 0 auto;
+  width: min(
+    var(--container-width),
+    calc(100% - (var(--container-padding) * 2))
+  );
+  margin-inline: auto;
 }
 
 
@@ -1391,7 +1453,7 @@ button:focus-visible {
 ---------------------------------------- */
 
 .skills__header {
-  margin-bottom: 80px;
+  margin-bottom: 56px;
 }
 
 .skills__title {
@@ -1418,7 +1480,7 @@ button:focus-visible {
   grid-template-columns: 70px minmax(280px, 0.9fr) 1.1fr;
   gap: 40px;
 
-  padding: 72px 0;
+  padding: 48px 0;
 
   border-bottom: 1px solid var(--color-border);
 }
@@ -1498,7 +1560,7 @@ button:focus-visible {
 ---------------------------------------- */
 
 .skills__other {
-  margin-top: 120px;
+  margin-top: 80px;
 }
 
 .skills__other-heading {
@@ -1517,7 +1579,7 @@ button:focus-visible {
 
 .skills__other-list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
 
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
@@ -1892,7 +1954,7 @@ button:focus-visible {
   .skill-feature {
     grid-template-columns: 1fr;
     gap: 0;
-    padding: 40px 0;
+    padding: 48px 0;
   }
 
   .skill-feature__number {
@@ -2482,6 +2544,18 @@ button:focus-visible {
   box-shadow: 0 12px 34px rgba(35, 32, 31, 0.09);
 }
 
+.nicospo-opening {
+  max-width: 640px;
+  margin: 32px auto 0;
+}
+
+.nicospo-opening video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
 .design-detail__info {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -3027,3 +3101,111 @@ main { position: relative; isolation: isolate; }
 .back-to-top:focus-visible { outline: 3px solid #a78bb0; outline-offset: 3px; }
 @media (max-width: 600px) { .back-to-top { width: 44px; height: 44px; right: 16px; bottom: 18px; } }
 @media (prefers-reduced-motion: reduce) { .back-to-top { transition: none; } }
+
+/* Portfolio update: experience, project links and responsive hero. */
+.hero,
+.hero__inner {
+  min-height: max(650px, 80svh);
+}
+.hero__inner {
+  padding-block: 110px 48px;
+}
+.hero__title {
+  margin-bottom: 24px;
+  font-size: clamp(30px, 3.05vw, 42px);
+}
+.hero__description {
+  color: #625b59;
+}
+.hero__experience {
+  font-weight: 700;
+  color: var(--color-text);
+}
+.skill-feature__specialty {
+  display: inline-block;
+  margin-inline-start: 12px;
+  color: #77627d;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.project-card--tamerume {
+  grid-column: 1 / -1;
+  background: #eee9ef;
+  border-radius: 20px;
+  padding: clamp(24px, 4vw, 48px);
+}
+.project-card--tamerume .project-card__description {
+  max-width: 760px;
+  min-height: 0;
+}
+.project-card--tamerume .project-card__link {
+  margin-top: 20px;
+}
+.design-detail__feature {
+  margin-block: 48px;
+}
+.design-detail__feature p {
+  color: var(--color-subtext);
+  line-height: 2;
+  max-width: 780px;
+}
+#contact { scroll-margin-top: 90px; }
+
+@media (max-width: 768px) {
+  .hero,
+  .hero__inner {
+    min-height: auto;
+  }
+  .hero__inner {
+    padding-block: max(120px, 20svh) 64px;
+  }
+  .hero__title {
+    font-size: clamp(27px, 7vw, 40px);
+  }
+  .hero__description {
+    font-size: var(--font-size-sm);
+  }
+  .hero .hero__visual {
+    height: 85%;
+    opacity: 0.55;
+  }
+  #contact { scroll-margin-top: 76px; }
+  .design-detail__feature { margin-block: 36px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.featured-project {
+  padding-bottom: 0;
+}
+
+.other-projects {
+  padding-top: 96px;
+  padding-bottom: clamp(80px, 12vw, 160px);
+}
+
+.other-projects__inner {
+  border-top: 1px solid var(--color-border);
+  padding-top: 60px;
+}
+
+.other-projects__header {
+  margin-bottom: 36px;
+}
+
+.other-projects__heading {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.portfolio-profile {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.portfolio-profile .skills {
+  padding-top: clamp(64px, 12vw, 160px);
+}
